@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    padding: 0;
+    color: rgba(255, 255, 255, 0.87);
+    background-color: #0f0f0f;
+}
+
+#app {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#score-text {
+    /* Aquí usas los márgenes que quieras, ya no dependen de Phaser */
+    top: 5vh; /* 5% de la altura de la pantalla */
+    left: 5vw; /* 5% del ancho de la pantalla */
+    text-shadow: 2px 2px 4px #000; /* Para que se lea aunque el fondo sea claro */
+}
+
+#ui-container {
+    display: none; /* Oculto por defecto */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 10;
+}
